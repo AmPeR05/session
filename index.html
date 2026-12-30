@@ -348,20 +348,7 @@
             <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Быстрый старт</p>
             <span class="text-[11px] text-slate-400">готовые наборы вопросов</span>
           </div>
-          <div id="quiz-presets" class="flex flex-wrap gap-2">
-            <button type="button" data-preset="op_exam" class="preset-chip px-3.5 py-2 rounded-xl border border-violet-200 bg-violet-50 text-violet-800 text-xs sm:text-sm font-semibold flex items-center gap-1.5">
-              🎓 Экзамен ОП: 2 вопроса
-            </button>
-            <button type="button" data-preset="op_all" class="preset-chip px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs sm:text-sm font-medium flex items-center gap-1.5">
-              💻 ОП: весь банк вопросов
-            </button>
-            <button type="button" data-preset="na_new" class="preset-chip px-3.5 py-2 rounded-xl border border-cyan-200 bg-cyan-50 text-cyan-800 text-xs sm:text-sm font-semibold flex items-center gap-1.5">
-              📏 Начерт: вопросы 15–28 (новые)
-            </button>
-            <button type="button" data-preset="na_all" class="preset-chip px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs sm:text-sm font-medium flex items-center gap-1.5">
-              📏 Начерт: все 144
-            </button>
-          </div>
+          <div id="quiz-presets" class="flex flex-wrap gap-2"></div>
           <p id="quiz-presets-hint" class="text-[11px] sm:text-xs text-slate-500 leading-relaxed"></p>
         </div>
 
@@ -457,44 +444,44 @@
           <button type="button" data-tsubj="linal" class="ticket-subj-btn text-left p-2.5 rounded-xl border transition-all bg-[#006837] text-white border-[#006837] shadow-xs">
             <div class="flex items-center justify-between gap-1">
               <span class="text-xs sm:text-sm font-bold">📐 Линал (1.1.1)</span>
-              <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-white/20 font-semibold">Готово</span>
+              <span data-badge class="text-[10px] px-1.5 py-0.5 rounded-full bg-white/20 font-semibold">Готово</span>
             </div>
-            <p class="text-[11px] opacity-85 mt-0.5">Билет (3 теории + 3 практики)</p>
+            <p data-sub class="text-[11px] opacity-85 mt-0.5">Билет (3 теории + 3 практики)</p>
           </button>
           <button type="button" data-tsubj="org" class="ticket-subj-btn text-left p-2.5 rounded-xl border transition-all bg-slate-50 text-slate-700 border-slate-200 hover:bg-emerald-50/50">
             <div class="flex items-center justify-between gap-1">
               <span class="text-xs sm:text-sm font-bold">🏛️ ОРГ</span>
-              <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-100 text-[#006837] font-semibold">Готово</span>
+              <span data-badge class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-100 text-[#006837] font-semibold">Готово</span>
             </div>
-            <p class="text-[11px] text-slate-500 mt-0.5">25 случайных вопросов</p>
+            <p data-sub class="text-[11px] text-slate-500 mt-0.5">25 случайных вопросов</p>
           </button>
           <button type="button" data-tsubj="matan" class="ticket-subj-btn text-left p-2.5 rounded-xl border transition-all bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100">
             <div class="flex items-center justify-between gap-1">
               <span class="text-xs sm:text-sm font-bold">∫ Матан (1.1.2)</span>
-              <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-slate-200 text-slate-600 font-semibold">Позже</span>
+              <span data-badge class="text-[10px] px-1.5 py-0.5 rounded-full bg-slate-200 text-slate-600 font-semibold">Позже</span>
             </div>
-            <p class="text-[11px] text-slate-400 mt-0.5">Образцов билетов пока нет</p>
+            <p data-sub class="text-[11px] text-slate-400 mt-0.5">Образцов билетов пока нет</p>
           </button>
           <button type="button" data-tsubj="op" class="ticket-subj-btn text-left p-2.5 rounded-xl border transition-all bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100">
             <div class="flex items-center justify-between gap-1">
               <span class="text-xs sm:text-sm font-bold">💻 Основы прог-я</span>
-              <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-100 text-[#006837] font-semibold">Готово</span>
+              <span data-badge class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-100 text-[#006837] font-semibold">Готово</span>
             </div>
-            <p class="text-[11px] text-slate-500 mt-0.5">Билет: 2 вопроса из 18</p>
+            <p data-sub class="text-[11px] text-slate-500 mt-0.5">Билет: 2 вопроса из 18</p>
           </button>
           <button type="button" data-tsubj="phys" class="ticket-subj-btn text-left p-2.5 rounded-xl border transition-all bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100">
             <div class="flex items-center justify-between gap-1">
               <span class="text-xs sm:text-sm font-bold">⚡ Физика (1.1.2)</span>
-              <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-slate-200 text-slate-600 font-semibold">Позже</span>
+              <span data-badge class="text-[10px] px-1.5 py-0.5 rounded-full bg-slate-200 text-slate-600 font-semibold">Позже</span>
             </div>
-            <p class="text-[11px] text-slate-400 mt-0.5">Образцов билетов пока нет</p>
+            <p data-sub class="text-[11px] text-slate-400 mt-0.5">Образцов билетов пока нет</p>
           </button>
           <button type="button" data-tsubj="nachert" class="ticket-subj-btn text-left p-2.5 rounded-xl border transition-all bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100">
             <div class="flex items-center justify-between gap-1">
               <span class="text-xs sm:text-sm font-bold">📏 Начерт</span>
-              <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-100 text-[#006837] font-semibold">Готово</span>
+              <span data-badge class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-100 text-[#006837] font-semibold">Готово</span>
             </div>
-            <p class="text-[11px] text-slate-500 mt-0.5">144 ответа + образец билета</p>
+            <p data-sub class="text-[11px] text-slate-500 mt-0.5">144 ответа + образец билета</p>
           </button>
         </div>
       </div>
@@ -579,6 +566,7 @@
         selfCheck: false,
         expandAllProofs: false,
         ticketSubj: 'linal',
+        linalMode: 'ticket',
         ticketNumber: 1,
         showAllSolutions: false,
         mastered: {},
@@ -797,14 +785,99 @@
         if (totalEl) totalEl.textContent = `${subjQs.length} по предмету (всего ${data.quizQuestions.length})`;
         const subEl = document.getElementById('quiz-subtitle');
         if (subEl) subEl.textContent = QUIZ_SUBTITLES[state.subject] || 'Проверка формулировок и ключевых понятий по выбранному предмету.';
-        const hintEl = document.getElementById('quiz-presets-hint');
-        if (hintEl) {
-          const opExam = data.items.filter(i => i.chapterId === 'op_exam').length;
-          const opQuiz = data.quizQuestions.filter(q => q.chapterId === 'op_exam').length;
-          const naNew = data.quizQuestions.filter(q => /^na_pdf_(1[5-9]|2[0-8])$/.test(q.id)).length;
-          hintEl.innerHTML = `🎓 <strong>Экзамен ОП</strong> — билет из 2 случайных вопросов, как на экзамене (всего ${opExam} официальных, в банке ${opQuiz} тестовых). ` +
-            `📏 <strong>Вопросы 15–28 начерта</strong> — ${naNew} новых вопросов (толщина линий, штрихпунктир, шрифты, основы проецирования), которых не было в исходном PDF.`;
+        renderQuizPresets();
+      }
+
+      // ==== Быстрый старт: у каждого предмета свой набор ====
+      const QUIZ_PRESETS = {
+        matan: [
+          { label: 'Пределы (вопросы 1–18)', ch: ['ch1'] },
+          { label: 'Производные (19–38)', ch: ['ch2'] },
+          { label: 'Интегралы (39–47)', ch: ['ch3'] },
+          { label: 'Практика · глава 4', ch: ['ch4'] },
+          { label: 'Весь матан', ch: ['ch1', 'ch2', 'ch3', 'ch4'] }
+        ],
+        linal: [
+          { label: 'Линейная алгебра', ch: ['linal_la'] },
+          { label: 'Векторная алгебра', ch: ['linal_va'] },
+          { label: 'Аналитическая геометрия', ch: ['linal_ag'] },
+          { label: 'Образец билета №0', ch: ['linal_prac'] },
+          { label: 'Весь линал', ch: ['linal_la', 'linal_va', 'linal_ag', 'linal_prac'] }
+        ],
+        org: [
+          { label: 'Формат экзамена: 25 вопросов', ch: ['org_s1', 'org_s2', 'org_s3', 'org_s4', 'org_defs'], limit: 25, accent: true },
+          { label: 'Термины и памятка', ch: ['org_defs'] },
+          { label: 'Весь банк ОРГ', ch: ['org_s1', 'org_s2', 'org_s3', 'org_s4', 'org_defs'] }
+        ],
+        op: [
+          { label: '🎓 Экзамен ОП: 2 вопроса', ch: ['op_exam'], limit: 2, accent: true },
+          { label: 'Вопросы 1–18 (по списку)', ids: /^op_exam_q\d+$/, ch: ['op_exam'] },
+          { label: 'Доп. разборы (сложное)', ids: /^op_exam_x\d+$/, ch: ['op_exam'] },
+          { label: 'Весь банк ОП', ch: ['op_exam', 'op_lec1_3', 'op_lec4_5', 'op_lec6_7', 'op_srs'] }
+        ],
+        phys: [
+          { label: 'Теория: измерения и МНК', ch: ['phys_theory'] },
+          { label: 'Практики 1–4', ch: ['phys_prac'] },
+          { label: 'Вся физика', ch: ['phys_theory', 'phys_prac'] }
+        ],
+        nachert: [
+          { label: 'Новые вопросы 15–28', ids: /^na_pdf_(1[5-9]|2[0-8])$/, ch: ['na_rules', 'na_proj'], accent: true },
+          { label: 'Правила оформления (1–22)', ch: ['na_rules'] },
+          { label: 'Плоскость и преобразования', ch: ['na_plane'] },
+          { label: 'Поверхности', ch: ['na_surf'] },
+          { label: 'Пересечения и развёртки', ch: ['na_intersect'] },
+          { label: 'Аксонометрия', ch: ['na_axon'] },
+          { label: 'Весь банк (144)', prefix: 'na_' }
+        ]
+      };
+
+      const QUIZ_PRESET_HINTS = {
+        matan: 'Разделы соответствуют главам курса: пределы, дифференциальное и интегральное исчисление, разборы практик.',
+        linal: 'Банк линала по трём разделам: линейная алгебра, векторная алгебра, аналитическая геометрия. 6 задач КР по ангеому генерируются во вкладке «Билеты / КР».',
+        org: 'Экзамен ОРГ — 25 случайных тестовых вопросов. Чип «Формат экзамена» сразу собирает такой набор.',
+        op: 'На экзамене по ОП вытягиваются 2 вопроса из 18 официальных — чип «Экзамен ОП» тренирует именно этот формат.',
+        phys: 'Теория по измерениям и погрешностям плюс разборы практик 1–4.',
+        nachert: 'Вопросы 15–28 (толщина линий, штрихпунктир, шрифты, основы проецирования) добавлены впервые — их не было в исходном PDF.'
+      };
+
+      function buildPresetPool(def) {
+        let pool = data.quizQuestions.filter(q => {
+          if (def.ids) return def.ids.test(q.id);
+          if (def.prefix) return (q.chapterId || '').startsWith(def.prefix);
+          if (def.ch) return def.ch.includes(q.chapterId);
+          return false;
+        });
+        pool = shuffle(pool);
+        if (def.limit) pool = pool.slice(0, def.limit);
+        return pool;
+      }
+
+      function renderQuizPresets() {
+        const block = document.getElementById('quiz-presets-block');
+        const wrap = document.getElementById('quiz-presets');
+        const hint = document.getElementById('quiz-presets-hint');
+        if (!block || !wrap) return;
+        const defs = QUIZ_PRESETS[state.subject] || [];
+        if (!defs.length) {
+          block.classList.add('hidden');
+          return;
         }
+        block.classList.remove('hidden');
+        const visible = defs.map((d, idx) => ({ d, idx, count: buildPresetPool(d).length })).filter(x => x.count > 0);
+        if (!visible.length) {
+          block.classList.add('hidden');
+          return;
+        }
+        wrap.innerHTML = visible.map(({ d, idx, count }) => {
+          const cls = d.accent
+            ? 'border-violet-200 bg-violet-50 text-violet-800 font-semibold'
+            : 'border-slate-200 bg-white text-slate-700 font-medium hover:bg-emerald-50/50 hover:border-emerald-200';
+          return `<button type="button" data-preset-idx="${idx}" class="preset-chip px-3.5 py-2 rounded-xl border ${cls} text-xs sm:text-sm flex items-center gap-2">
+            <span>${d.label}</span>
+            <span class="text-[10px] px-1.5 py-0.5 rounded-full ${d.accent ? 'bg-violet-200/70 text-violet-900' : 'bg-slate-100 text-slate-500'} font-semibold">${count}</span>
+          </button>`;
+        }).join('');
+        if (hint) hint.textContent = QUIZ_PRESET_HINTS[state.subject] || '';
       }
 
       function stripTags(html) {
@@ -1132,15 +1205,592 @@
         }
       }
 
+      // ================= Аналитическая геометрия: генераторы задач =================
+      function agN(v) { return String(v).replace(/-/g, '−'); }
+      function agP(v) { return v < 0 ? `(${agN(v)})` : `${v}`; }
+      function agVecToStr(v) { return `(${v.map(agN).join('; ')})`; }
+      // Форматирование многочлена: terms = [[коэф, 'x²'], [коэф, 'x'], [коэф, '']]
+      function agTerms(terms) {
+        let out = '';
+        terms.forEach(t => {
+          const coef = t[0], str = t[1] || '';
+          if (!coef) return;
+          const abs = Math.abs(coef);
+          const sign = out ? (coef < 0 ? ' − ' : ' + ') : (coef < 0 ? '−' : '');
+          out += `${sign}${(abs === 1 && str) ? '' : abs}${str}`;
+        });
+        return (out || '0') + ' = 0';
+      }
+      function agFree(num, den) {
+        // свободный член в записи y = k·x + c
+        if (den === 0) return '';
+        const val = num / den;
+        if (val === 0) return '';
+        const label = Number.isInteger(val) ? `${Math.abs(val)}` : agFrac(Math.abs(num), Math.abs(den));
+        return `${val > 0 ? '+ ' : '− '}${label}`;
+      }
+      function agBin(v, base) {
+        if (v === 0) return base;
+        return `(${base} ${v > 0 ? '−' : '+'} ${Math.abs(v)})`;
+      }
+      function agGcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { [a, b] = [b, a % b]; } return a || 1; }
+      function agFrac(p, q) {
+        if (q === 0) return '∞';
+        const g = agGcd(p, q);
+        let num = p / g, den = q / g;
+        if (den < 0) { num = -num; den = -den; }
+        return den === 1 ? `${agN(num)}` : `${agN(num)}/${den}`;
+      }
+      // «2/3·(x − 1)», но «(x − 1)» при коэффициенте 1 и «−(x − 1)» при −1
+      function agTimes(fracStr, txt) {
+        if (fracStr === '1') return txt;
+        if (fracStr === '−1') return `−${txt}`;
+        return `${fracStr}·${txt}`;
+      }
+      // «2·v», но просто «v», если коэффициент равен 1 (или −1 → «−v»)
+      function agMul(c, txt) {
+        if (c === 1) return txt;
+        if (c === -1) return `−${txt}`;
+        return `${agN(c)}·${txt}`;
+      }
+      // «y − 3», «y + 3» или «y» — сдвиг без внешних скобок
+      function agShift(v, base) {
+        if (v === 0) return base;
+        return v > 0 ? `${base} − ${v}` : `${base} + ${Math.abs(v)}`;
+      }
+      // раскрытая запись x² − 2x₀x
+      function agSqSpan(v, base) {
+        if (v === 0) return `${base}²`;
+        const k = 2 * Math.abs(v);
+        return `${base}² ${v > 0 ? '−' : '+'} ${k === 1 ? '' : k}${base}`;
+      }
+      // 25(x² − 4x) либо 9y², если сдвига нет
+      function agGroupSpan(coef, v, base) {
+        return v === 0 ? `${coef}${base}²` : `${coef}(${agSqSpan(v, base)})`;
+      }
+      // 25[(x − 2)² − 4] либо 9y²
+      function agGroupDone(coef, v, base) {
+        return v === 0 ? `${coef}${base}²` : `${coef}[${agSqDone(v, base)}]`;
+      }
+      // «(x − 2)² − 4» — результат выделения полного квадрата
+      function agSqDone(v, base) {
+        if (v === 0) return `${base}²`;
+        return `${agBin(v, base)}² − ${v * v}`;
+      }
+      function agCanon(x0, y0, z0, d) {
+        const frac = (v, base, den) => {
+          const num = v === 0 ? base : (v > 0 ? `(${base} − ${v})` : `(${base} + ${Math.abs(v)})`);
+          if (den === 1) return num;
+          return `${num} / ${den < 0 ? `(${agN(den)})` : den}`;
+        };
+        return `${frac(x0, 'x', d[0])} = ${frac(y0, 'y', d[1])} = ${frac(z0, 'z', d[2])}`;
+      }
+      // сумма слагаемых с их знаками: [[коэф, 'текст'], ...]
+      function agLinearCombo(items) {
+        let out = '';
+        items.forEach(([c, txt]) => {
+          if (!c) return;
+          const abs = Math.abs(c);
+          const sign = out ? (c < 0 ? ' − ' : ' + ') : (c < 0 ? '−' : '');
+          if (!txt) out += `${sign}${abs}`;
+          else {
+            const isVar = /^[A-Za-zα-ωΑ-Ω]/.test(txt);
+            out += `${sign}${abs === 1 ? '' : `${abs}${isVar ? '' : '·'}`}${txt}`;
+          }
+        });
+        return out || '0';
+      }
+      // параметрическая запись прямой
+      function agParam(M0, l) {
+        const term = (c, m) => {
+          const tPart = c === 0 ? '' : (c === 1 ? 't' : (c === -1 ? '−t' : `${agN(c)}t`));
+          if (m === 0) return tPart || '0';
+          if (!tPart) return agN(m);
+          return `${agN(m)} ${c > 0 ? '+' : '−'} ${Math.abs(c) === 1 ? '' : Math.abs(c)}t`;
+        };
+        return `x = ${term(l[0], M0[0])}, &nbsp; y = ${term(l[1], M0[1])}, &nbsp; z = ${term(l[2], M0[2])}`;
+      }
+      // Плоскость через точку M₀ с нормалью N: вид N·(X−M₀)=0
+      function agNormalForm(N, M0) {
+        let out = '';
+        N.forEach((c, i) => {
+          if (!c) return;
+          const v = ['x', 'y', 'z'][i];
+          const absC = Math.abs(c);
+          const inner = M0[i] === 0 ? v : `(${M0[i] > 0 ? `${v} − ${M0[i]}` : `${v} + ${Math.abs(M0[i])}`})`;
+          const sign = out ? (c < 0 ? ' − ' : ' + ') : (c < 0 ? '−' : '');
+          out += `${sign}${absC === 1 ? '' : absC}${inner}`;
+        });
+        return out + ' = 0';
+      }
+      function agCross(u, v) { return [u[1]*v[2]-u[2]*v[1], u[2]*v[0]-u[0]*v[2], u[0]*v[1]-u[1]*v[0]]; }
+      function agSub(u, v) { return [u[0]-v[0], u[1]-v[1], u[2]-v[2]]; }
+      function agDot(u, v) { return u[0]*v[0] + u[1]*v[1] + u[2]*v[2]; }
+      function agLen(u) { return Math.sqrt(agDot(u, u)); }
+      function agIsZeroVec(v) { return v.every(c => c === 0); }
+      function agDeg(cos) { return (Math.acos(Math.min(1, Math.max(-1, Math.abs(cos)))) * 180 / Math.PI).toFixed(1); }
+      function agFirstNonZero(v) { return v.find(c => c !== 0) || 0; }
+
+      // ---- Задача 1: прямая, перпендикулярная данной, через точку пересечения двух прямых ----
+      function agTask1() {
+        let px = randInt(-4, 4), py = randInt(-4, 4);
+        if (px === 0 && py === 0) px = randInt(1, 4);
+        let a = pickNonZero(-5, 5), b = pickNonZero(-5, 5);
+        let gAB = 0;
+        while (agGcd(a, b) !== 1 && gAB++ < 30) {
+          if (Math.abs(a) === 1 || Math.abs(b) === 1) break;
+          b = pickNonZero(-5, 5);
+        }
+        const c = -(a * px + b * py);
+        let a1 = pickNonZero(-5, 5), b1 = pickNonZero(-5, 5);
+        let a2 = pickNonZero(-5, 5), b2 = pickNonZero(-5, 5);
+        let guard = 0;
+        const coprimePair = (x, y) => agGcd(x, y) === 1;
+        while (guard++ < 40) {
+          const badDet = Math.abs(a1 * b2 - a2 * b1) < 1;
+          const badGcd = !coprimePair(a1, b1) || !coprimePair(a2, b2);
+          if (!badDet && !badGcd) break;
+          a1 = pickNonZero(-5, 5); b1 = pickNonZero(-5, 5);
+          a2 = pickNonZero(-5, 5); b2 = pickNonZero(-5, 5);
+        }
+        const det = a1 * b2 - a2 * b1;
+        const c1 = -(a1 * px + b1 * py), c2 = -(a2 * px + b2 * py);
+        const d1 = -c1, d2 = -c2;
+        const numX = d1 * b2 - d2 * b1, numY = a1 * d2 - a2 * d1;
+        const A = b, B = -a, C = a * py - b * px;
+        const kGiven = agFrac(-a, b);
+        const kPerp = agFrac(b, a);
+        const freeTerm = (a * py - b * px);
+        return {
+          num: 1,
+          tag: 'Прямая на плоскости',
+          prompt: `<p>Составить уравнение прямой, перпендикулярной прямой <span class="m">${agTerms([[a,'x'],[b,'y'],[c,'']])}</span> и проходящей через точку пересечения прямых <span class="m">${agTerms([[a1,'x'],[b1,'y'],[c1,'']])}</span> и <span class="m">${agTerms([[a2,'x'],[b2,'y'],[c2,'']])}</span>.</p>`,
+          solution: `
+            <p class="font-semibold text-slate-900">1. Точка пересечения двух прямых</p>
+            <p>Записываем систему в виде
+              <span class="m">${fmtLin([a1,b1],['x','y'])} = ${agN(d1)}</span>,
+              <span class="m">${fmtLin([a2,b2],['x','y'])} = ${agN(d2)}</span>.
+              Определитель системы <span class="m">Δ = a₁b₂ − a₂b₁ = ${agN(det)} ≠ 0</span> ⇒ прямые пересекаются в единственной точке.
+              По формулам Крамера:</p>
+            <p class="m">x = (${agP(d1)}·${agP(b2)} − ${agP(d2)}·${agP(b1)}) / ${agP(det)} = ${agN(numX)} / ${agP(det)} = ${agN(px)};</p>
+            <p class="m">y = (${agP(a1)}·${agP(d2)} − ${agP(a2)}·${agP(d1)}) / ${agP(det)} = ${agN(numY)} / ${agP(det)} = ${agN(py)}.</p>
+            <p>Итак, <span class="m">P${agVecToStr([px, py])}</span> — точка пересечения.</p>
+            <p class="font-semibold text-slate-900 mt-3">2. Условие перпендикулярности</p>
+            <p>У данной прямой <span class="m">${agTerms([[a,'x'],[b,'y'],[c,'']])}</span> нормальный вектор
+              <span class="m">n = ${agVecToStr([a, b])}</span> и угловой коэффициент <span class="m">k = −a/b = ${kGiven}</span>.
+              Для перпендикулярной прямой <span class="m">k<sub>⊥</sub> = −1/k = ${kPerp}</span>
+              (эквивалентно: её направляющим вектором служит нормаль исходной прямой, <span class="m">s = ${agVecToStr([a, b])}</span>).</p>
+            <p class="font-semibold text-slate-900 mt-3">3. Уравнение прямой</p>
+            <p class="m">${agShift(py, 'y')} = ${agTimes(kPerp, agBin(px, 'x'))} &nbsp;⇒&nbsp; y = ${agTimes(kPerp, 'x')} ${agFree(freeTerm, a)}</p>
+            <p>В общем виде (умножаем на знаменатель и переносим всё влево):</p>
+            <p class="m">${agTerms([[A,'x'],[B,'y'],[C,'']])}</p>
+            <p class="mt-2"><strong>Ответ:</strong> <span class="m">${agTerms([[A,'x'],[B,'y'],[C,'']])}</span>
+              (или <span class="m">y = ${agTimes(kPerp, 'x')} ${agFree(freeTerm, a)}</span>).</p>`
+        };
+      }
+
+      // ---- Задача 2: плоскость через две параллельные прямые ----
+      function agTask2() {
+        const m = pickNonZero(-4, 4), n = pickNonZero(-4, 4), p = pickNonZero(-4, 4);
+        const s = [m, n, p];
+        const Ask = [randInt(-4, 4), randInt(-4, 4), randInt(-4, 4)];
+        let B = [randInt(-5, 5), randInt(-5, 5), randInt(-5, 5)];
+        const n1 = [p, 0, -m], n2 = [0, p, -n];
+        let guard = 0, AB = agSub(B, Ask), cr = agCross(s, AB);
+        while (guard++ < 60) {
+          const onL2 = (p * (Ask[0] - B[0]) - m * (Ask[2] - B[2]) === 0) && (p * (Ask[1] - B[1]) - n * (Ask[2] - B[2]) === 0);
+          if (!agIsZeroVec(cr) && !onL2) break;
+          B = [B[0] + 1, B[1] + (guard % 2), B[2]];
+          AB = agSub(B, Ask);
+          cr = agCross(s, AB);
+        }
+        const N = cr;
+        const D = -(N[0] * Ask[0] + N[1] * Ask[1] + N[2] * Ask[2]);
+        const s2 = agCross(n1, n2);
+        const eq1 = [[p, 'x'], [-m, 'z'], [m * B[2] - p * B[0], '']];
+        const eq2 = [[p, 'y'], [-n, 'z'], [n * B[2] - p * B[1], '']];
+        return {
+          num: 2,
+          tag: 'Плоскость через две параллельные прямые',
+          prompt: `<p>Записать уравнение плоскости, проходящей через две параллельные прямые (параллельность доказать):
+            <span class="m">${agCanon(Ask[0], Ask[1], Ask[2], s)}</span> и
+            <span class="m">{ ${agTerms(eq1)}; ${agTerms(eq2)} }</span>.</p>`,
+          solution: `
+            <p class="font-semibold text-slate-900">1. Доказываем параллельность прямых</p>
+            <p>Первая прямая задана канонически, её направляющий вектор <span class="m">s₁ = ${agVecToStr(s)}</span>.
+              Вторая задана как линия пересечения плоскостей с нормалями
+              <span class="m">n₁ = ${agVecToStr(n1)}</span> и <span class="m">n₂ = ${agVecToStr(n2)}</span>,
+              поэтому её направляющий вектор:</p>
+            <p class="m">s₂ = n₁ × n₂ = ${agVecToStr(s2)} = ${agMul(p, agVecToStr(s))}.</p>
+            <p>Векторы <span class="m">s₁</span> и <span class="m">s₂</span> коллинеарны ⇒ прямые параллельны или совпадают.
+              Точка <span class="m">A${agVecToStr(Ask)}</span> первой прямой не удовлетворяет уравнениям второй прямой,
+              значит прямые <strong>различны</strong>, и через них проходит единственная плоскость.</p>
+            <p class="font-semibold text-slate-900 mt-3">2. Строим плоскость</p>
+            <p>Она содержит точку <span class="m">A${agVecToStr(Ask)}</span> и векторы
+              <span class="m">s = ${agVecToStr(s)}</span> и <span class="m"><span style="text-decoration:overline">AB</span> = ${agVecToStr(AB)}</span>
+              (точка второй прямой <span class="m">B${agVecToStr(B)}</span>). Нормальный вектор:</p>
+            <p class="m">N = s × AB = ${agVecToStr(N)}.</p>
+            <p>Уравнение: <span class="m">${agNormalForm(N, Ask)}</span>, т.е.</p>
+            <p class="m">${agTerms([[N[0],'x'],[N[1],'y'],[N[2],'z'],[D,'']])}</p>
+            <p class="mt-2"><strong>Ответ:</strong> <span class="m">${agTerms([[N[0],'x'],[N[1],'y'],[N[2],'z'],[D,'']])}</span></p>`
+        };
+      }
+
+      // ---- Задача 3: плоскость через точку перпендикулярно вектору + угол с плоскостью ----
+      function agTask3() {
+        const M0 = [randInt(-4, 4), randInt(-4, 4), randInt(-4, 4)];
+        const N = [pickNonZero(-3, 3), pickNonZero(-3, 3), pickNonZero(-3, 3)];
+        let a = pickNonZero(-3, 3), b = randInt(-2, 2), c = pickNonZero(-3, 3);
+        const d = -randInt(-8, 8);
+        let guard = 0;
+        while (guard++ < 30) {
+          if (!agIsZeroVec(agCross(N, [a, b, c]))) break;
+          b = b + 1;
+        }
+        const D = -(N[0] * M0[0] + N[1] * M0[1] + N[2] * M0[2]);
+        const dotAbs = Math.abs(agDot(N, [a, b, c]));
+        const nLen2 = a*a + b*b + c*c;
+        const cos = dotAbs / (agLen(N) * Math.sqrt(nLen2));
+        return {
+          num: 3,
+          tag: 'Плоскость по точке и нормали · угол между плоскостями',
+          prompt: `<p>Записать уравнение плоскости, проходящей через точку <span class="m">M₀${agVecToStr(M0)}</span>
+            перпендикулярно вектору <span class="m">N = ${agVecToStr(N)}</span>.
+            Найти острый угол, который эта плоскость образует с плоскостью <span class="m">${agTerms([[a,'x'],[b,'y'],[c,'z'],[d,'']])}</span>.</p>`,
+          solution: `
+            <p class="font-semibold text-slate-900">1. Уравнение плоскости</p>
+            <p>Плоскость, проходящая через точку <span class="m">M₀</span> с нормальным вектором <span class="m">N</span>,
+              задаётся уравнением <span class="m">N·(X − M₀) = 0</span>:</p>
+            <p class="m">${agNormalForm(N, M0)}</p>
+            <p>Раскрывая скобки, получаем общее уравнение:</p>
+            <p class="m">${agTerms([[N[0],'x'],[N[1],'y'],[N[2],'z'],[D,'']])}</p>
+            <p class="font-semibold text-slate-900 mt-3">2. Острый угол с заданной плоскостью</p>
+            <p>Угол между плоскостями равен углу между их нормалями, для острого угла берём модуль:
+              <span class="m">n = ${agVecToStr([a, b, c])}</span> — нормаль второй плоскости.</p>
+            <p class="m">cos φ = |N·n| / (|N|·|n|) = ${dotAbs} / (√${agDot(N, N)} · √${nLen2}) = ${dotAbs} / √${agDot(N, N) * nLen2} ≈ ${cos.toFixed(4)}</p>
+            <p>Значит <strong>φ ≈ ${agDeg(cos)}°</strong> — это острый угол между плоскостями
+              (второй угол равен 180° − φ).</p>
+            <p class="mt-2"><strong>Ответ:</strong> <span class="m">${agTerms([[N[0],'x'],[N[1],'y'],[N[2],'z'],[D,'']])}</span>, φ ≈ ${agDeg(cos)}°.</p>`
+        };
+      }
+
+      // ---- Задача 4: прямая через точку параллельно вектору; значение C для параллельности плоскости ----
+      function agTask4() {
+        const M0 = [randInt(-4, 4), randInt(-4, 4), randInt(-4, 4)];
+        let l1 = pickNonZero(-4, 4), l2 = pickNonZero(-4, 4);
+        let l3 = Math.random() < 0.5 ? 1 : -1;
+        let a = pickNonZero(-3, 3), b = pickNonZero(-3, 3);
+        let C = -(a * l1 + b * l2) / l3;
+        let guard = 0;
+        // следим, чтобы C ≠ 0 (иначе условие l·n = 0 выполнялось бы тождественно)
+        while (C === 0 && guard++ < 30) {
+          a = pickNonZero(-3, 3);
+          b = pickNonZero(-3, 3);
+          C = -(a * l1 + b * l2) / l3;
+        }
+        const d = -randInt(-8, 8);
+        const l = [l1, l2, l3];
+        const notInPlane = (a * M0[0] + b * M0[1] + C * M0[2] + d) !== 0;
+        return {
+          num: 4,
+          tag: 'Прямая в пространстве · параллельность плоскости',
+          prompt: `<p>Прямая проходит через точку <span class="m">M₀${agVecToStr(M0)}</span> параллельно вектору
+            <span class="m">l = ${agVecToStr(l)}</span>. Записать уравнение прямой и указать, при каком значении
+            <span class="m">C</span> эта прямая будет параллельна плоскости
+            <span class="m">${agTerms([[a,'x'],[b,'y'],[1,'Cz'],[d,'']])}</span>.</p>`,
+          solution: `
+            <p class="font-semibold text-slate-900">1. Канонические уравнения прямой</p>
+            <p>Прямая через точку <span class="m">M₀${agVecToStr(M0)}</span> с направляющим вектором
+              <span class="m">l = ${agVecToStr(l)}</span>:</p>
+            <p class="m">${agCanon(M0[0], M0[1], M0[2], l)}</p>
+            <p>Параметрически: <span class="m">${agParam(M0, l)}</span>.</p>
+            <p class="font-semibold text-slate-900 mt-3">2. Условие параллельности прямой и плоскости</p>
+            <p>Прямая параллельна плоскости (или лежит в ней), когда направляющий вектор перпендикулярен нормали плоскости:
+              <span class="m">l · n = 0</span>, где <span class="m">n = (${agN(a)}; ${agN(b)}; C)</span>.</p>
+            <p class="m">${agLinearCombo([[a, agP(l[0])], [b, agP(l[1])], [l3, 'C']])} = 0
+               &nbsp;⇒&nbsp; ${agLinearCombo([[a * l1 + b * l2, ''], [l3, 'C']])} = 0
+               &nbsp;⇒&nbsp; <strong>C = ${agN(C)}</strong>.</p>
+            <p>${notInPlane
+              ? 'При найденном C точка M₀ не лежит в плоскости, поэтому прямая ей <strong>параллельна</strong>, а не принадлежит.'
+              : 'При найденном C точка M₀ лежит в плоскости — в этом случае прямая целиком принадлежит плоскости (это тоже частный случай «не пересекает»).'}</p>
+            <p class="mt-2"><strong>Ответ:</strong> <span class="m">${agCanon(M0[0], M0[1], M0[2], l)}</span>; <span class="m">C = ${agN(C)}</span>.</p>`
+        };
+      }
+
+      // ---- Задача 5: прямая через две точки; пересечение с данной прямой, точка и угол ----
+      function agTask5() {
+        let M1 = [randInt(-5, 5), randInt(-5, 5), randInt(-5, 4)];
+        let M2 = [randInt(-5, 5), randInt(-5, 5), randInt(-4, 5)];
+        let dd = agSub(M2, M1), guard = 0;
+        while ((dd.some(c => c === 0) || agIsZeroVec(dd)) && guard++ < 40) {
+          M2 = [M2[0] + (guard % 3 === 0 ? 1 : 0), M2[1] + (guard % 2 === 0 ? 1 : 0), M2[2] + 1];
+          dd = agSub(M2, M1);
+        }
+        // красивая каноническая запись: первый ненулевой компонент направления — положительный
+        if (agFirstNonZero(dd) < 0) { const tmp = M1; M1 = M2; M2 = tmp; dd = agSub(M2, M1); }
+        let w = [pickNonZero(-4, 4), pickNonZero(-4, 4), pickNonZero(-4, 4)];
+        guard = 0;
+        while (agIsZeroVec(agCross(dd, w)) && guard++ < 30) { w = [w[0] + 1, w[1], w[2]]; }
+        if (agFirstNonZero(w) < 0) w = w.map(v => -v);
+        const P = [M1[0] + 3 * dd[0], M1[1] + 3 * dd[1], M1[2] + 3 * dd[2]];   // λ = 3
+        const Q = [P[0] - 2 * w[0], P[1] - 2 * w[1], P[2] - 2 * w[2]];        // μ = 2
+        const cos = agDot(dd, w) / (agLen(dd) * agLen(w));
+        const cr = agCross(dd, w);
+        return {
+          num: 5,
+          tag: 'Взаимное расположение прямых в пространстве',
+          prompt: `<p>Записать уравнение прямой, проходящей через точки <span class="m">M₁${agVecToStr(M1)}</span> и
+            <span class="m">M₂${agVecToStr(M2)}</span>. Доказать, что она пересекается с прямой
+            <span class="m">${agCanon(Q[0], Q[1], Q[2], w)}</span>. Найти точку пересечения и угол между ними.</p>`,
+          solution: `
+            <p class="font-semibold text-slate-900">1. Уравнение прямой M₁M₂</p>
+            <p><span class="m">s₁ = <span style="text-decoration:overline">M₁M₂</span> = ${agVecToStr(dd)}</span>, поэтому</p>
+            <p class="m">${agCanon(M1[0], M1[1], M1[2], dd)}</p>
+            <p class="font-semibold text-slate-900 mt-3">2. Доказываем, что прямые пересекаются</p>
+            <p>Направляющие векторы <span class="m">s₁ = ${agVecToStr(dd)}</span> и <span class="m">s₂ = ${agVecToStr(w)}</span>
+              не коллинеарны: <span class="m">s₁ × s₂ = ${agVecToStr(cr)} ≠ 0</span>, значит прямые либо пересекаются,
+              либо скрещиваются. Записываем параметрически и приравниваем координаты:</p>
+            <p class="m">${agLinearCombo([[M1[0], ''], [dd[0], 'λ']])} = ${agLinearCombo([[Q[0], ''], [w[0], 'μ']])},<br>
+               ${agLinearCombo([[M1[1], ''], [dd[1], 'λ']])} = ${agLinearCombo([[Q[1], ''], [w[1], 'μ']])},<br>
+               ${agLinearCombo([[M1[2], ''], [dd[2], 'λ']])} = ${agLinearCombo([[Q[2], ''], [w[2], 'μ']])}.</p>
+            <p>Система совместна при <span class="m">λ = 3, μ = 2</span> — все три уравнения дают одну и ту же точку:</p>
+            <p class="m">P = M₁ + 3·s₁ = ${agVecToStr(P)} = Q + 2·s₂.</p>
+            <p>Следовательно прямые <strong>пересекаются</strong> (а не скрещиваются) в точке <span class="m">P${agVecToStr(P)}</span>.</p>
+            <p class="font-semibold text-slate-900 mt-3">3. Угол между прямыми</p>
+            <p class="m">cos φ = |s₁·s₂| / (|s₁|·|s₂|) = ${Math.abs(agDot(dd, w))} / (√${agDot(dd, dd)} · √${agDot(w, w)}) = ${Math.abs(agDot(dd, w))} / √${agDot(dd, dd) * agDot(w, w)} ≈ ${Math.abs(cos).toFixed(4)}</p>
+            <p>Угол между прямыми берётся острый: <strong>φ ≈ ${agDeg(cos)}°</strong>.</p>
+            <p class="mt-2"><strong>Ответ:</strong> <span class="m">${agCanon(M1[0], M1[1], M1[2], dd)}</span>;
+              прямые пересекаются в точке <span class="m">P${agVecToStr(P)}</span>; φ ≈ ${agDeg(cos)}°.</p>`
+        };
+      }
+
+      // ---- Задача 6: кривая второго порядка ----
+      function agTask6() {
+        const kind = ['ellipse', 'hyperbola', 'parabolaH', 'parabolaV'][randInt(0, 3)];
+        let x0 = randInt(-3, 3), y0 = randInt(-3, 3);
+        const a = randInt(2, 5), b = randInt(2, 5);
+        const a2 = a * a, b2 = b * b;
+        const shift = v => (v === 0 ? '' : (v > 0 ? ` − ${v}` : ` + ${Math.abs(v)}`));
+
+        if (kind === 'ellipse') {
+          const eq = agTerms([[b2, 'x²'], [a2, 'y²'], [-2 * b2 * x0, 'x'], [-2 * a2 * y0, 'y'], [b2 * x0 * x0 + a2 * y0 * y0 - a2 * b2, '']]);
+          const cFoc = Math.abs(a2 - b2), cVal = Math.sqrt(cFoc);
+          const foc = a >= b
+            ? `фокусы на горизонтальной оси: <span class="m">c = √${cFoc} ≈ ${cVal.toFixed(2)}</span>, <span class="m">F₁${agVecToStr([(x0 - cVal).toFixed(2).replace('.', ','), y0])}</span>, <span class="m">F₂${agVecToStr([(x0 + cVal).toFixed(2).replace('.', ','), y0])}</span>`
+            : `фокусы на вертикальной оси: <span class="m">c = √${cFoc} ≈ ${cVal.toFixed(2)}</span>`;
+          return {
+            num: 6,
+            tag: 'Кривая второго порядка · эллипс',
+            prompt: `<p>Определить, какую кривую определяет уравнение <span class="m">${eq}</span>. Привести его к каноническому виду и построить кривую.</p>`,
+            solution: `
+              <p class="font-semibold text-slate-900">1. Группируем слагаемые и выделяем полные квадраты</p>
+              <p class="m">${agGroupSpan(b2, x0, 'x')} + ${agGroupSpan(a2, y0, 'y')} = ${agN(a2 * b2 - b2 * x0 * x0 - a2 * y0 * y0)}</p>
+              <p>Дополняем каждую скобку до полного квадрата (<span class="m">x² − 2x₀x = (x − x₀)² − x₀²</span>):</p>
+              <p class="m">${agGroupDone(b2, x0, 'x')} + ${agGroupDone(a2, y0, 'y')} = ${agN(a2 * b2 - b2 * x0 * x0 - a2 * y0 * y0)}</p>
+              <p class="m">${b2}${agBin(x0, 'x')}² + ${a2}${agBin(y0, 'y')}² = ${agN(a2 * b2)}</p>
+              <p class="font-semibold text-slate-900 mt-3">2. Канонический вид</p>
+              <p class="m">${agBin(x0, 'x')}² / ${a2} + ${agBin(y0, 'y')}² / ${b2} = 1</p>
+              <p>Это <strong>эллипс</strong> с центром <span class="m">C${agVecToStr([x0, y0])}</span> и полуосями
+                <span class="m">a = ${a}</span> (вдоль Ox) и <span class="m">b = ${b}</span> (вдоль Oy);
+                вершины: <span class="m">${agVecToStr([x0 - a, y0])}, ${agVecToStr([x0 + a, y0])}, ${agVecToStr([x0, y0 - b])}, ${agVecToStr([x0, y0 + b])}</span>;
+                ${foc}; эксцентриситет <span class="m">ε = c / ${Math.max(a, b)} ≈ ${(cVal / Math.max(a, b)).toFixed(3)}</span>.</p>
+              <p class="font-semibold text-slate-900 mt-3">3. Построение</p>
+              <p>Проводим оси симметрии <span class="m">x = ${agN(x0)}</span> и <span class="m">y = ${agN(y0)}</span>, отмечаем центр,
+                откладываем по горизонтали ±${a}, по вертикали ±${b} и проводим замкнутую кривую через четыре вершины.</p>
+              <p class="mt-2"><strong>Ответ:</strong> эллипс <span class="m">${agBin(x0, 'x')}²/${a2} + ${agBin(y0, 'y')}²/${b2} = 1</span>,
+                полуоси ${a} и ${b}, центр <span class="m">${agVecToStr([x0, y0])}</span>.</p>`
+          };
+        }
+
+        if (kind === 'hyperbola') {
+          const eq = agTerms([[b2, 'x²'], [-a2, 'y²'], [-2 * b2 * x0, 'x'], [2 * a2 * y0, 'y'], [b2 * x0 * x0 - a2 * y0 * y0 - a2 * b2, '']]);
+          return {
+            num: 6,
+            tag: 'Кривая второго порядка · гипербола',
+            prompt: `<p>Определить, какую кривую определяет уравнение <span class="m">${eq}</span>. Привести его к каноническому виду и построить кривую.</p>`,
+            solution: `
+              <p class="font-semibold text-slate-900">1. Группируем и выделяем полные квадраты</p>
+              <p class="m">${agGroupSpan(b2, x0, 'x')} − ${agGroupSpan(a2, y0, 'y')} = ${agN(a2 * b2 - b2 * x0 * x0 + a2 * y0 * y0)}</p>
+              <p class="m">${agGroupDone(b2, x0, 'x')} − ${agGroupDone(a2, y0, 'y')} = ${agN(a2 * b2 - b2 * x0 * x0 + a2 * y0 * y0)}</p>
+              <p class="m">${b2}${agBin(x0, 'x')}² − ${a2}${agBin(y0, 'y')}² = ${agN(a2 * b2)}</p>
+              <p class="font-semibold text-slate-900 mt-3">2. Канонический вид</p>
+              <p class="m">${agBin(x0, 'x')}² / ${a2} − ${agBin(y0, 'y')}² / ${b2} = 1</p>
+              <p>Это <strong>гипербола</strong> с центром <span class="m">C${agVecToStr([x0, y0])}</span>,
+                действительная полуось <span class="m">a = ${a}</span> (вдоль Ox), мнимая <span class="m">b = ${b}</span>;
+                вершины <span class="m">${agVecToStr([x0 - a, y0])}</span> и <span class="m">${agVecToStr([x0 + a, y0])}</span>;
+                <span class="m">c = √(a² + b²) = √${a2 + b2} ≈ ${Math.sqrt(a2 + b2).toFixed(2)}</span>.</p>
+              <p class="font-semibold text-slate-900 mt-3">3. Асимптоты и построение</p>
+              <p class="m">${agShift(y0, 'y')} = ± (b/a)${agBin(x0, 'x')} = ± ${b % a === 0 && b / a === 1 ? '' : `${agFrac(b, a)}·`}${agBin(x0, 'x')}</p>
+              <p>Строим осевой прямоугольник <span class="m">x = ${agN(x0)} ± ${a}</span>, <span class="m">y = ${agN(y0)} ± ${b}</span>,
+                через его диагонали проводим асимптоты, а ветви гиперболы — через вершины.</p>
+              <p class="mt-2"><strong>Ответ:</strong> гипербола <span class="m">${agBin(x0, 'x')}²/${a2} − ${agBin(y0, 'y')}²/${b2} = 1</span>,
+                центр <span class="m">${agVecToStr([x0, y0])}</span>, асимптоты <span class="m">${agShift(y0, 'y')} = ± ${b % a === 0 && b / a === 1 ? '' : `${agFrac(b, a)}·`}${agBin(x0, 'x')}</span>.</p>`
+          };
+        }
+
+        const p = (Math.random() < 0.5 ? -1 : 1) * randInt(1, 3);
+        if (kind === 'parabolaH') {
+          // (y − y0)² = 2p(x − x0): ветви вдоль Ox
+          if (y0 === 0) y0 += 1;
+          const eq = agTerms([[1, 'y²'], [-2 * y0, 'y'], [-2 * p, 'x'], [y0 * y0 + 2 * p * x0, '']]);
+          return {
+            num: 6,
+            tag: 'Кривая второго порядка · парабола',
+            prompt: `<p>Определить, какую кривую определяет уравнение <span class="m">${eq}</span>. Привести его к каноническому виду и построить кривую.</p>`,
+            solution: `
+              <p class="font-semibold text-slate-900">1. Выделяем полный квадрат по y</p>
+              <p class="m">y² ${y0 === 0 ? '' : (y0 > 0 ? `− ${2 * y0}y` : `+ ${2 * Math.abs(y0)}y`)} = (y ${y0 === 0 ? '' : (y0 > 0 ? `− ${y0}` : `+ ${Math.abs(y0)}`)})² − ${y0 * y0}</p>
+              <p class="m">${agBin(y0, 'y')}² = ${agN(2 * p)}${agBin(x0, 'x')}</p>
+              <p class="font-semibold text-slate-900 mt-3">2. Канонический вид и параметры</p>
+              <p class="m">${agBin(y0, 'y')}² = ${agN(2 * p)}${agBin(x0, 'x')}</p>
+              <p>Это <strong>парабола</strong> с вершиной <span class="m">V${agVecToStr([x0, y0])}</span>, параметр
+                <span class="m">p = ${agN(p)}</span>, ось симметрии <span class="m">y = ${agN(y0)}</span>,
+                ветви направлены ${p > 0 ? 'вправо' : 'влево'};
+                фокус <span class="m">F${agVecToStr([x0 + p / 2, y0])}</span>, директриса <span class="m">x = ${agN(x0 - p / 2)}</span>.</p>
+              <p class="font-semibold text-slate-900 mt-3">3. Построение</p>
+              <p>Отмечаем вершину и ось симметрии; при <span class="m">x = ${agN(x0 + 2 * p)}</span> получаем
+                <span class="m">y = ${agN(y0)} ± ${2 * Math.abs(p)}</span>. Через три точки проводим симметричную ветвь.</p>
+              <p class="mt-2"><strong>Ответ:</strong> парабола <span class="m">${agBin(y0, 'y')}² = ${agN(2 * p)}${agBin(x0, 'x')}</span>,
+                вершина <span class="m">${agVecToStr([x0, y0])}</span>.</p>`
+          };
+        }
+        // (x − x0)² = 2p(y − y0): ветви вдоль Oy
+        if (x0 === 0) x0 += 1;
+        const eq = agTerms([[1, 'x²'], [-2 * x0, 'x'], [-2 * p, 'y'], [x0 * x0 + 2 * p * y0, '']]);
+        return {
+          num: 6,
+          tag: 'Кривая второго порядка · парабола',
+          prompt: `<p>Определить, какую кривую определяет уравнение <span class="m">${eq}</span>. Привести его к каноническому виду и построить кривую.</p>`,
+          solution: `
+            <p class="font-semibold text-slate-900">1. Выделяем полный квадрат по x</p>
+            <p class="m">x² ${x0 === 0 ? '' : (x0 > 0 ? `− ${2 * x0}x` : `+ ${2 * Math.abs(x0)}x`)} = (x ${x0 === 0 ? '' : (x0 > 0 ? `− ${x0}` : `+ ${Math.abs(x0)}`)})² − ${x0 * x0}</p>
+            <p class="m">${agBin(x0, 'x')}² = ${agN(2 * p)}${agBin(y0, 'y')}</p>
+            <p class="font-semibold text-slate-900 mt-3">2. Канонический вид и параметры</p>
+            <p class="m">${agBin(x0, 'x')}² = ${agN(2 * p)}${agBin(y0, 'y')}</p>
+            <p>Это <strong>парабола</strong> с вершиной <span class="m">V${agVecToStr([x0, y0])}</span>, параметр
+              <span class="m">p = ${agN(p)}</span>, ось симметрии <span class="m">x = ${agN(x0)}</span>,
+              ветви направлены ${p > 0 ? 'вверх' : 'вниз'};
+              фокус <span class="m">F${agVecToStr([x0, y0 + p / 2])}</span>, директриса <span class="m">y = ${agN(y0 - p / 2)}</span>.</p>
+            <p class="font-semibold text-slate-900 mt-3">3. Построение</p>
+            <p>Отмечаем вершину и ось симметрии; при <span class="m">y = ${agN(y0 + 2 * p)}</span> получаем
+              <span class="m">x = ${agN(x0)} ± ${2 * Math.abs(p)}</span>. Проводим симметричную ветвь.</p>
+            <p class="mt-2"><strong>Ответ:</strong> парабола <span class="m">${agBin(x0, 'x')}² = ${agN(2 * p)}${agBin(y0, 'y')}</span>,
+              вершина <span class="m">${agVecToStr([x0, y0])}</span>.</p>`
+        };
+      }
+
+      // ---- Блок «задача» для билета и контрольной ----
+      function krTaskBlock(t) {
+        return `
+          <div class="p-5 sm:p-6 space-y-3">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-full bg-[#006837] text-white text-xs font-bold flex items-center justify-center">${t.num}</span>
+              <span class="text-xs font-semibold text-[#006837] uppercase tracking-wider">${t.tag}</span>
+            </div>
+            <div class="text-sm text-slate-800 leading-relaxed">${t.prompt}</div>
+            <div>
+              <button type="button" data-action="toggle-kr-sol" class="text-xs font-semibold text-[#006837] hover:text-[#004d28] flex items-center gap-1.5">
+                <i data-lucide="chevron-down" class="w-4 h-4 transition-transform ${state.showAllSolutions ? 'rotate-180' : ''}"></i>
+                <span>${state.showAllSolutions ? 'Скрыть ответ и решение' : 'Показать ответ и решение'}</span>
+              </button>
+              <div class="kr-sol-body ${state.showAllSolutions ? '' : 'hidden'} mt-3 p-4 rounded-xl bg-emerald-50/40 border border-emerald-200/80 text-sm text-slate-700 leading-relaxed">
+                ${t.solution}
+              </div>
+            </div>
+          </div>`;
+      }
+
+      // ---- Контрольная работа по аналитической геометрии (6 задач) ----
+      function buildLinalKrSheet() {
+        const tasks = [agTask1(), agTask2(), agTask3(), agTask4(), agTask5(), agTask6()];
+        const variant = state.ticketNumber++;
+        return `
+          <div class="bg-white rounded-2xl border border-emerald-200 shadow-sm overflow-hidden">
+            <div class="bg-emerald-50/70 border-b border-emerald-200/80 px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-[#006837]">Контрольная работа · аналитическая геометрия</p>
+                <h3 class="text-lg font-bold text-slate-900 mt-0.5">Вариант № ${variant} · 6 задач</h3>
+              </div>
+              <span class="text-xs font-medium text-slate-500">По образцу примерного варианта КР</span>
+            </div>
+            <div class="divide-y divide-slate-100">
+              ${tasks.map(krTaskBlock).join('')}
+            </div>
+          </div>`;
+      }
+
+      // ---- Экзаменационный билет по линалу (3 теории + 3 практики) ----
+      function buildLinalExamTicket() {
+        const laPool = data.items.filter(i => i.chapterId === 'linal_la');
+        const vaPool = data.items.filter(i => i.chapterId === 'linal_va');
+        const agPool = data.items.filter(i => i.chapterId === 'linal_ag');
+        const q1 = laPool[randInt(0, laPool.length - 1)];
+        const q3 = vaPool[randInt(0, vaPool.length - 1)];
+        const q5 = agPool[randInt(0, agPool.length - 1)];
+        const p2 = generateLinalPracticalLA();
+        const p4 = generateLinalPracticalVA();
+        const p6 = [agTask1, agTask2, agTask3, agTask4, agTask5, agTask6][randInt(0, 5)]();
+
+        const ticketNum = state.ticketNumber++;
+        const blocks = [
+          { num: 1, tag: 'Теория · Линейная алгебра', prompt: `<p class="font-semibold text-slate-900">${q1.title}</p>`, solution: `${q1.statement}${q1.proof ? `<div class="mt-3 pt-3 border-t border-emerald-200/70">${q1.proof}</div>` : ''}` },
+          { num: 2, tag: 'Практика · Линейная алгебра', prompt: p2.prompt, solution: p2.solution },
+          { num: 3, tag: 'Теория · Векторная алгебра', prompt: `<p class="font-semibold text-slate-900">${q3.title}</p>`, solution: `${q3.statement}${q3.proof ? `<div class="mt-3 pt-3 border-t border-emerald-200/70">${q3.proof}</div>` : ''}` },
+          { num: 4, tag: 'Практика · Векторная алгебра', prompt: p4.prompt, solution: p4.solution },
+          { num: 5, tag: 'Теория · Аналитическая геометрия', prompt: `<p class="font-semibold text-slate-900">${q5.title}</p>`, solution: `${q5.statement}${q5.proof ? `<div class="mt-3 pt-3 border-t border-emerald-200/70">${q5.proof}</div>` : ''}` },
+          { num: 6, tag: 'Практика · Аналитическая геометрия', prompt: p6.prompt, solution: p6.solution }
+        ];
+
+        return `
+          <div class="bg-white rounded-2xl border border-emerald-200 shadow-sm overflow-hidden">
+            <div class="bg-emerald-50/70 border-b border-emerald-200/80 px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-[#006837]">Отделение математики и математической физики · ТПУ</p>
+                <h3 class="text-lg font-bold text-slate-900 mt-0.5">Билет № ${ticketNum} · Математика 1.1.1 (Линал)</h3>
+              </div>
+              <span class="text-xs font-medium text-slate-500">Экзамен 2026–2027 уч. года</span>
+            </div>
+            <div class="divide-y divide-slate-100">
+              ${blocks.map(b => `
+                <div class="p-5 sm:p-6 space-y-3">
+                  <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-full bg-[#006837] text-white text-xs font-bold flex items-center justify-center">${b.num}</span>
+                    <span class="text-xs font-semibold text-[#006837] uppercase tracking-wider">${b.tag}</span>
+                  </div>
+                  <div class="text-sm text-slate-800 leading-relaxed">${b.prompt}</div>
+                  <div>
+                    <button type="button" data-action="toggle-kr-sol" class="text-xs font-semibold text-[#006837] hover:text-[#004d28] flex items-center gap-1.5">
+                      <i data-lucide="chevron-down" class="w-4 h-4 transition-transform ${state.showAllSolutions ? 'rotate-180' : ''}"></i>
+                      <span>${state.showAllSolutions ? 'Скрыть ответ и решение' : 'Показать ответ и решение'}</span>
+                    </button>
+                    <div class="kr-sol-body ${state.showAllSolutions ? '' : 'hidden'} mt-3 p-4 rounded-xl bg-emerald-50/40 border border-emerald-200/80 text-sm text-slate-700 leading-relaxed">
+                      ${b.solution}
+                    </div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>`;
+      }
+
       function renderTicketView() {
+        const READY_TICKET_SUBJECTS = ['linal', 'org', 'nachert', 'op'];
         document.querySelectorAll('.ticket-subj-btn').forEach(btn => {
           const active = btn.dataset.tsubj === state.ticketSubj;
-          const ready = btn.dataset.tsubj === 'linal' || btn.dataset.tsubj === 'org';
+          const ready = READY_TICKET_SUBJECTS.includes(btn.dataset.tsubj);
           if (active) {
             btn.className = 'ticket-subj-btn text-left p-2.5 rounded-xl border transition-all bg-[#006837] text-white border-[#006837] shadow-xs';
           } else {
             btn.className = `ticket-subj-btn text-left p-2.5 rounded-xl border transition-all ${ready ? 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-emerald-50/50' : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'}`;
           }
+          const badge = btn.querySelector('[data-badge]');
+          if (badge) {
+            badge.textContent = ready ? 'Готово' : 'Позже';
+            badge.className = 'text-[10px] px-1.5 py-0.5 rounded-full font-semibold ' +
+              (active ? 'bg-white/20 text-white' : (ready ? 'bg-emerald-100 text-[#006837]' : 'bg-slate-200 text-slate-600'));
+          }
+          const sub = btn.querySelector('[data-sub]');
+          if (sub) sub.className = 'text-[11px] mt-0.5 ' + (active ? 'opacity-85' : (ready ? 'text-slate-500' : 'text-slate-400'));
         });
 
         const actionsBar = document.getElementById('ticket-actions-bar');
@@ -1285,95 +1935,21 @@
         }
 
         if (state.ticketSubj === 'linal') {
-          const laPool = data.items.filter(i => i.chapterId === 'linal_la');
-          const vaPool = data.items.filter(i => i.chapterId === 'linal_va');
-          const agPool = data.items.filter(i => i.chapterId === 'linal_ag');
-          const q1 = laPool[randInt(0, laPool.length - 1)];
-          const q3 = vaPool[randInt(0, vaPool.length - 1)];
-          const q5 = agPool[randInt(0, agPool.length - 1)];
-          const p2 = generateLinalPracticalLA();
-          const p4 = generateLinalPracticalVA();
-
-          const ticketNum = state.ticketNumber++;
-          const blocks = [
-            {
-              num: 1,
-              tag: 'Теория · Линейная алгебра',
-              prompt: `<p class="font-semibold text-slate-900">${q1.title}</p>`,
-              solution: `${q1.statement}${q1.proof ? `<div class="mt-3 pt-3 border-t border-emerald-200/70">${q1.proof}</div>` : ''}`
-            },
-            {
-              num: 2,
-              tag: 'Практика · Линейная алгебра',
-              prompt: p2.prompt,
-              solution: p2.solution
-            },
-            {
-              num: 3,
-              tag: 'Теория · Векторная алгебра',
-              prompt: `<p class="font-semibold text-slate-900">${q3.title}</p>`,
-              solution: `${q3.statement}${q3.proof ? `<div class="mt-3 pt-3 border-t border-emerald-200/70">${q3.proof}</div>` : ''}`
-            },
-            {
-              num: 4,
-              tag: 'Практика · Векторная алгебра',
-              prompt: p4.prompt,
-              solution: p4.solution
-            },
-            {
-              num: 5,
-              tag: 'Теория · Аналитическая геометрия',
-              prompt: `<p class="font-semibold text-slate-900">${q5.title}</p>`,
-              solution: `${q5.statement}${q5.proof ? `<div class="mt-3 pt-3 border-t border-emerald-200/70">${q5.proof}</div>` : ''}`
-            },
-            {
-              num: 6,
-              tag: 'Практика · Аналитическая геометрия',
-              empty: true
-            }
-          ];
-
-          container.innerHTML = `
-            <div class="bg-white rounded-2xl border border-emerald-200 shadow-sm overflow-hidden">
-              <div class="bg-emerald-50/70 border-b border-emerald-200/80 px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3">
-                <div>
-                  <p class="text-[11px] font-semibold uppercase tracking-wider text-[#006837]">Отделение математики и математической физики · ТПУ</p>
-                  <h3 class="text-lg font-bold text-slate-900 mt-0.5">Билет № ${ticketNum} · Математика 1.1.1 (Линал)</h3>
-                </div>
-                <span class="text-xs font-medium text-slate-500">Экзамен 2026–2027 уч. года</span>
-              </div>
-              <div class="divide-y divide-slate-100">
-                ${blocks.map(b => b.empty ? `
-                  <div class="p-5 sm:p-6 bg-slate-50/60">
-                    <div class="flex items-center gap-2 mb-2">
-                      <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-600 text-xs font-bold flex items-center justify-center">6</span>
-                      <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">${b.tag}</span>
-                    </div>
-                    <div class="rounded-xl border-2 border-dashed border-slate-200 bg-white p-4 text-sm text-slate-500">
-                      Практическое задание по аналитической геометрии пока отсутствует — контрольной работы по этой теме ещё не было. Задания появятся после её проведения.
-                    </div>
-                  </div>
-                ` : `
-                  <div class="p-5 sm:p-6 space-y-3">
-                    <div class="flex items-center gap-2">
-                      <span class="w-6 h-6 rounded-full bg-[#006837] text-white text-xs font-bold flex items-center justify-center">${b.num}</span>
-                      <span class="text-xs font-semibold text-[#006837] uppercase tracking-wider">${b.tag}</span>
-                    </div>
-                    <div class="text-sm text-slate-800 leading-relaxed">${b.prompt}</div>
-                    <div>
-                      <button type="button" data-action="toggle-kr-sol" class="text-xs font-semibold text-[#006837] hover:text-[#004d28] flex items-center gap-1.5">
-                        <i data-lucide="chevron-down" class="w-4 h-4 transition-transform ${state.showAllSolutions ? 'rotate-180' : ''}"></i>
-                        <span>${state.showAllSolutions ? 'Скрыть ответ и решение' : 'Показать ответ и решение'}</span>
-                      </button>
-                      <div class="kr-sol-body ${state.showAllSolutions ? '' : 'hidden'} mt-3 p-4 rounded-xl bg-emerald-50/40 border border-emerald-200/80 text-sm text-slate-700 leading-relaxed">
-                        ${b.solution}
-                      </div>
-                    </div>
-                  </div>
-                `).join('')}
-              </div>
-            </div>
-          `;
+          const mode = state.linalMode === 'kr' ? 'kr' : 'ticket';
+          const modeBtn = (id, label, sub) => {
+            const active = mode === id;
+            return `<button type="button" data-linal-mode="${id}" class="preset-chip flex-1 min-w-[220px] text-left px-3.5 py-2.5 rounded-xl border transition-all ${active ? 'bg-[#006837] text-white border-[#006837] shadow-sm' : 'bg-white text-slate-700 border-slate-200 hover:bg-emerald-50/60'}">
+              <span class="block text-xs sm:text-sm font-bold">${label}</span>
+              <span class="block text-[11px] ${active ? 'opacity-85' : 'text-slate-500'} mt-0.5">${sub}</span>
+            </button>`;
+          };
+          const modeBar = `
+            <div class="flex flex-wrap items-stretch gap-2 p-1.5">
+              ${modeBtn('ticket', 'Экзаменационный билет', '3 теории + 3 практики, как на экзамене')}
+              ${modeBtn('kr', 'КР по аналитической геометрии', '6 задач по образцу варианта')}
+            </div>`;
+          const body = mode === 'kr' ? buildLinalKrSheet() : buildLinalExamTicket();
+          container.innerHTML = `<div class="space-y-3">${modeBar}${body}</div>`;
           refreshIcons();
           return;
         }
@@ -1693,6 +2269,12 @@
         });
       });
       document.getElementById('tickets-container').addEventListener('click', (e) => {
+        const modeBtn = e.target.closest('[data-linal-mode]');
+        if (modeBtn) {
+          state.linalMode = modeBtn.dataset.linalMode;
+          renderTicketView();
+          return;
+        }
         const btn = e.target.closest('button[data-action="toggle-kr-sol"]');
         if (!btn) return;
         const body = btn.parentElement.querySelector('.kr-sol-body');
@@ -1726,20 +2308,17 @@
 
       document.getElementById('start-quiz-btn').addEventListener('click', () => startQuiz());
       document.getElementById('quiz-presets').addEventListener('click', (e) => {
-        const btn = e.target.closest('[data-preset]');
+        const btn = e.target.closest('[data-preset-idx]');
         if (!btn) return;
-        const kind = btn.dataset.preset;
-        let pool = [];
-        if (kind === 'op_exam') {
-          pool = shuffle(data.quizQuestions.filter(q => q.chapterId === 'op_exam')).slice(0, 2);
-        } else if (kind === 'op_all') {
-          pool = shuffle(data.quizQuestions.filter(q => q.chapterId === 'op_exam'));
-        } else if (kind === 'na_new') {
-          pool = shuffle(data.quizQuestions.filter(q => /^na_pdf_(1[5-9]|2[0-8])$/.test(q.id)));
-        } else if (kind === 'na_all') {
-          pool = shuffle(data.quizQuestions.filter(q => (q.chapterId || '').startsWith('na_')));
+        const def = (QUIZ_PRESETS[state.subject] || [])[parseInt(btn.dataset.presetIdx, 10)];
+        if (!def) return;
+        const pool = buildPresetPool(def);
+        if (!pool.length) {
+          const hint = document.getElementById('quiz-presets-hint');
+          if (hint) hint.textContent = 'В этом наборе пока нет вопросов — выберите другой раздел.';
+          return;
         }
-        if (pool.length) startQuiz(pool);
+        startQuiz(pool);
       });
 
       document.addEventListener('keydown', (e) => {
