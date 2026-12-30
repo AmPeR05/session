@@ -788,64 +788,71 @@
       }
 
       // ==== Быстрый старт: у каждого предмета свой набор ====
+      // Быстрый старт: у каждого предмета свой набор тем (group — заголовок группы)
       const QUIZ_PRESETS = {
         matan: [
-          { label: 'Пределы (вопросы 1–18)', ch: ['ch1'] },
-          { label: 'Производные (19–38)', ch: ['ch2'] },
-          { label: 'Интегралы (39–47)', ch: ['ch3'] },
-          { label: 'Практика · глава 4', ch: ['ch4'] },
-          { label: 'Весь матан', ch: ['ch1', 'ch2', 'ch3', 'ch4'] }
+          { group: 'По темам', label: 'Пределы (вопросы 1–18)', ch: ['ch1'] },
+          { group: 'По темам', label: 'Производные (19–38)', ch: ['ch2'] },
+          { group: 'По темам', label: 'Интегралы (39–47)', ch: ['ch3'] },
+          { group: 'По темам', label: 'Практика · глава 4', ch: ['ch4'] },
+          { group: 'Всё сразу', label: 'Весь матан', ch: ['ch1', 'ch2', 'ch3', 'ch4'] }
         ],
         linal: [
-          { label: 'Линейная алгебра', ch: ['linal_la'] },
-          { label: 'Векторная алгебра', ch: ['linal_va'] },
-          { label: 'Аналитическая геометрия', ch: ['linal_ag'] },
-          { label: 'Образец билета №0', ch: ['linal_prac'] },
-          { label: 'Весь линал', ch: ['linal_la', 'linal_va', 'linal_ag', 'linal_prac'] }
+          { group: 'По темам', label: 'Линейная алгебра', ch: ['linal_la'] },
+          { group: 'По темам', label: 'Векторная алгебра', ch: ['linal_va'] },
+          { group: 'По темам', label: 'Аналитическая геометрия', ch: ['linal_ag'] },
+          { group: 'Всё сразу', label: 'Весь линал', ch: ['linal_la', 'linal_va', 'linal_ag'] }
         ],
         org: [
-          { label: 'Формат экзамена: 25 вопросов', ch: ['org_s1', 'org_s2', 'org_s3', 'org_s4', 'org_defs'], limit: 25, accent: true },
-          { label: 'Термины и памятка', ch: ['org_defs'] },
-          { label: 'Весь банк ОРГ', ch: ['org_s1', 'org_s2', 'org_s3', 'org_s4', 'org_defs'] }
+          { group: 'Формат экзамена', label: '25 случайных вопросов', ch: ['org_s1', 'org_s2', 'org_s3', 'org_s4', 'org_defs'], limit: 25, accent: true },
+          { group: 'Всё сразу', label: 'Весь банк ОРГ', ch: ['org_s1', 'org_s2', 'org_s3', 'org_s4', 'org_defs'] }
         ],
         op: [
-          { label: '🎓 Экзамен ОП: 2 вопроса', ch: ['op_exam'], limit: 2, accent: true },
-          { label: 'Вопросы 1–18 (по списку)', ids: /^op_exam_q\d+$/, ch: ['op_exam'] },
-          { label: 'Доп. разборы (сложное)', ids: /^op_exam_x\d+$/, ch: ['op_exam'] },
-          { label: 'Весь банк ОП', ch: ['op_exam', 'op_lec1_3', 'op_lec4_5', 'op_lec6_7', 'op_srs'] }
+          { group: 'Формат экзамена', label: '🎓 Экзамен ОП: 2 вопроса', ch: ['op_exam'], limit: 2, accent: true },
+          { group: 'По темам', label: 'Вопросы 1–18 (по списку)', ids: /^op_exam_q\d+$/ },
+          { group: 'Всё сразу', label: 'Весь банк ОП', ch: ['op_exam', 'op_lec1_3', 'op_lec4_5', 'op_lec6_7', 'op_srs'] }
         ],
         phys: [
-          { label: 'Теория: измерения и МНК', ch: ['phys_theory'] },
-          { label: 'Практики 1–4', ch: ['phys_prac'] },
-          { label: 'Вся физика', ch: ['phys_theory', 'phys_prac'] }
+          { group: 'По темам', label: 'Теория: измерения и МНК', ch: ['phys_theory'] },
+          { group: 'По темам', label: 'Практики 1–4', ch: ['phys_prac'] },
+          { group: 'Всё сразу', label: 'Вся физика', ch: ['phys_theory', 'phys_prac'] }
         ],
         nachert: [
-          { label: 'Новые вопросы 15–28', ids: /^na_pdf_(1[5-9]|2[0-8])$/, ch: ['na_rules', 'na_proj'], accent: true },
-          { label: 'Правила оформления (1–22)', ch: ['na_rules'] },
-          { label: 'Плоскость и преобразования', ch: ['na_plane'] },
-          { label: 'Поверхности', ch: ['na_surf'] },
-          { label: 'Пересечения и развёртки', ch: ['na_intersect'] },
-          { label: 'Аксонометрия', ch: ['na_axon'] },
-          { label: 'Весь банк (144)', prefix: 'na_' }
+          // Оформление чертежа: ГОСТ 2.301 (форматы), 2.302 (масштабы), 2.303 (линии), 2.304 (шрифты)
+          { group: 'Оформление чертежа', label: 'Форматы и основная надпись', ids: /^na_pdf_[1-7]$/ },
+          { group: 'Оформление чертежа', label: 'Масштабы', ids: /^na_pdf_[89]$/ },
+          { group: 'Оформление чертежа', label: 'Линии чертежа', ids: /^na_pdf_(1[0-7])$/ },
+          { group: 'Оформление чертежа', label: 'Шрифты (ГОСТ 2.304-81)', ids: /^na_pdf_(1[89]|2[0-2])$/ },
+          // Проецирование и эпюр Монжа
+          { group: 'Проецирование и эпюр', label: 'Методы проецирования', ids: /^na_pdf_(2[3-8])$/ },
+          { group: 'Проецирование и эпюр', label: 'Эпюр Монжа, точка', ids: /^na_pdf_(29|3[0-5])$/ },
+          { group: 'Проецирование и эпюр', label: 'Прямая на эпюре', ids: /^na_pdf_(3[6-9]|4[0-7])$|^q_na_[12]$/ },
+          // Темы курса
+          { group: 'Темы курса', label: 'Плоскость и преобразования', ch: ['na_plane'] },
+          { group: 'Темы курса', label: 'Поверхности', ch: ['na_surf'] },
+          { group: 'Темы курса', label: 'Пересечения и развёртки', ch: ['na_intersect'] },
+          { group: 'Темы курса', label: 'Аксонометрия', ch: ['na_axon'] },
+          { group: 'Всё сразу', label: 'Весь банк начерталки', prefix: 'na_', accent: true }
         ]
       };
 
       const QUIZ_PRESET_HINTS = {
         matan: 'Разделы соответствуют главам курса: пределы, дифференциальное и интегральное исчисление, разборы практик.',
-        linal: 'Банк линала по трём разделам: линейная алгебра, векторная алгебра, аналитическая геометрия. 6 задач КР по ангеому генерируются во вкладке «Билеты / КР».',
-        org: 'Экзамен ОРГ — 25 случайных тестовых вопросов. Чип «Формат экзамена» сразу собирает такой набор.',
+        linal: 'Банк линала по трём разделам: линейная алгебра, векторная алгебра, аналитическая геометрия. Задачи по ангеому генерируются во вкладке «Билеты / КР».',
+        org: 'Экзамен ОРГ — 25 случайных тестовых вопросов. Чип «25 случайных вопросов» сразу собирает такой набор.',
         op: 'На экзамене по ОП вытягиваются 2 вопроса из 18 официальных — чип «Экзамен ОП» тренирует именно этот формат.',
         phys: 'Теория по измерениям и погрешностям плюс разборы практик 1–4.',
-        nachert: 'Вопросы 15–28 (толщина линий, штрихпунктир, шрифты, основы проецирования) добавлены впервые — их не было в исходном PDF.'
+        nachert: 'Наборы собраны по содержанию: сначала оформление чертежа (форматы, масштабы, линии, шрифты), затем проецирование и эпюр Монжа, дальше — темы курса.'
       };
 
       function buildPresetPool(def) {
-        let pool = data.quizQuestions.filter(q => {
-          if (def.ids) return def.ids.test(q.id);
-          if (def.prefix) return (q.chapterId || '').startsWith(def.prefix);
-          if (def.ch) return def.ch.includes(q.chapterId);
+        const match = q => {
+          if (def.ids && def.ids.test(q.id)) return true;
+          if (def.prefix && (q.chapterId || '').startsWith(def.prefix)) return true;
+          if (def.ch && def.ch.includes(q.chapterId)) return true;
           return false;
-        });
+        };
+        let pool = data.quizQuestions.filter(match);
         pool = shuffle(pool);
         if (def.limit) pool = pool.slice(0, def.limit);
         return pool;
@@ -867,7 +874,7 @@
           block.classList.add('hidden');
           return;
         }
-        wrap.innerHTML = visible.map(({ d, idx, count }) => {
+        const chip = ({ d, idx, count }) => {
           const cls = d.accent
             ? 'border-violet-200 bg-violet-50 text-violet-800 font-semibold'
             : 'border-slate-200 bg-white text-slate-700 font-medium hover:bg-emerald-50/50 hover:border-emerald-200';
@@ -875,7 +882,21 @@
             <span>${d.label}</span>
             <span class="text-[10px] px-1.5 py-0.5 rounded-full ${d.accent ? 'bg-violet-200/70 text-violet-900' : 'bg-slate-100 text-slate-500'} font-semibold">${count}</span>
           </button>`;
-        }).join('');
+        };
+        // раскладываем чипы по группам, сохраняя порядок объявления
+        const groups = [];
+        visible.forEach(item => {
+          const title = item.d.group || 'Наборы';
+          let bucket = groups.find(g => g.title === title);
+          if (!bucket) { bucket = { title, items: [] }; groups.push(bucket); }
+          bucket.items.push(item);
+        });
+        const withTitles = groups.length > 1;
+        wrap.innerHTML = groups.map((g, gi) => `
+          <div class="w-full ${gi ? 'pt-1' : ''}">
+            ${withTitles ? `<p class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">${g.title}</p>` : ''}
+            <div class="flex flex-wrap gap-2">${g.items.map(chip).join('')}</div>
+          </div>`).join('');
         if (hint) hint.textContent = QUIZ_PRESET_HINTS[state.subject] || '';
       }
 
