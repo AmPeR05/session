@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from content_nachert import NACHERT_ANSWERS_EXTRA, NACHERT_QUIZ  # noqa: E402
 from content_op import OP_CHAPTER, OP_ITEMS                    # noqa: E402
 from content_op_quiz import OP_QUIZ                            # noqa: E402
+from content_org_quiz import ORG_QUIZ                          # noqa: E402
 
 HTML = ROOT / "index.html"
 DATA_RE = re.compile(r'(<script[^>]*id="course-data"[^>]*>)(.*?)(</script>)', re.S)
@@ -59,6 +60,20 @@ def main():
             data["quizQuestions"].append(q)
             added_q += 1
 
+    # --- вопросы викторины по ОРГ (из PDF): вставляем в конец своей главы ---
+    added_org_q = 0
+    for q in ORG_QUIZ:
+        if q["id"] in have_q:
+            continue
+        last = max((i for i, x in enumerate(data["quizQuestions"])
+                    if x.get("chapterId") == q["chapterId"]), default=None)
+        if last is None:
+            data["quizQuestions"].append(q)
+        else:
+            data["quizQuestions"].insert(last + 1, q)
+        have_q.add(q["id"])
+        added_org_q += 1
+
     # --- уведомления предметов ---
     for subj in data["subjects"]:
         if subj["id"] == "op":
@@ -66,6 +81,15 @@ def main():
                 "Добавлен полный разбор официальных 18 вопросов к экзамену 2026 (ОП 1.1.0) с подробными ответами, "
                 "примерами кода и типичными ошибками. На экзамене вытягиваются 2 вопроса из этих 18 — "
                 "в викторине доступен режим «Экзамен ОП: 2 вопроса», а во вкладке «Билеты / КР» — генератор билета из 2 вопросов."
+            )
+        if subj["id"] == "org":
+            subj["notice"] = (
+                "В викторине теперь весь банк тестовых заданий из PDF к экзамену 2026 — 184 вопроса "
+                "(55 + 45 + 44 + 40 по четырём разделам). Добавлены пропущенные задания: субъекты РФ, "
+                "День народного единства и нерабочие праздники, характеристики цивилизационного подхода, "
+                "Вестфальская система, условия заключения брака, 17 традиционных ценностей из Указа № 809, "
+                "типы и пути формирования мировоззрения. Все вопросы — с вариантами ответа и подробным "
+                "объяснением; режим «25 вопросов» собирает тренировочный экзамен."
             )
         if subj["id"] == "nachert":
             subj["notice"] = (
@@ -80,7 +104,8 @@ def main():
 
     print("добавлено: ответов начерт =", added_answers,
           "| теория ОП =", added_items,
-          "| вопросов викторины =", added_q)
+          "| вопросов викторины =", added_q,
+          "| вопросов ОРГ из PDF =", added_org_q)
     print("итого: chapters =", len(data["chapters"]),
           "items =", len(data["items"]),
           "quiz =", len(data["quizQuestions"]),
